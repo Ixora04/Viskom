@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hasil Prediksi Naive Bayes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Hasil Prediksi</h1>
+
+    <h3>Input Anda:</h3>
+    <ul>
+        {% for key, val in input_data.items() %}
+            <li><strong>{{ key }}:</strong> {{ val }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Hasil Prediksi:</h3>
+    <div class="result-box">{{ result }}</div>
+    <br>
+
+    <a href="{{ url_for('tugas4_index') }}" class="btn">Prediksi Ulang</a>
+</div>
+
+</body>
+</html>

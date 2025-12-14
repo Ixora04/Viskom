@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas 1 – GLCM</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Analisis Tekstur GLCM</h1>
+
+    <p>Unggah gambar untuk menghitung fitur tekstur menggunakan metode GLCM:</p>
+
+    <form action="{{ url_for('tugas1_process') }}" method="POST" enctype="multipart/form-data">
+        <label>Pilih Gambar:</label>
+        <input type="file" name="image" accept="image/*" required>
+
+        <button type="submit">Proses GLCM</button>
+    </form>
+    <br>
+    
+    <a href="{{ url_for('home') }}" class="btn">Kembali ke Beranda</a>
+</div>
+</body>
+</html>

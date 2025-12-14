@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visi Komputer – Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Aplikasi Visi Komputer</h1>
+    <p>Izzuddin Maulidi</p>
+    <p>2311016310009</p>
+    <hr>
+    <p>Pilih salah satu metode berikut:</p>
+
+    <ul class="menu">
+    <li><a href="{{ url_for('tugas1_index') }}" class="btn">Tugas 1 – GLCM</a></li>
+    <br>
+    <li><a href="{{ url_for('tugas2_index') }}" class="btn">Tugas 2 – KNN</a></li>
+    <br>
+    <li><a href="{{ url_for('tugas3_index') }}" class="btn">Tugas 3 – Decision Tree</a></li>
+    <br>
+    <li><a href="{{ url_for('tugas4_index') }}" class="btn">Tugas 4 – Naive Bayes</a></li>
+</ul>
+
+</div>
+</body>
+</html>

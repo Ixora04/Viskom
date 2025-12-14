@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hasil GLCM</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Hasil Perhitungan GLCM</h1>
+
+    <h3>Gambar Input:</h3>
+    <img src="{{ url_for('static', filename='uploads/' + filename) }}"
+         alt="Input Image" style="max-width: 300px; border-radius: 10px;">
+
+    <h3>Fitur Tekstur:</h3>
+
+    <table>
+        <tr>
+            <th>Fitur</th>
+            <th>Nilai</th>
+        </tr>
+        <tr>
+            <td>Contrast</td>
+            <td>{{ contrast }}</td>
+        </tr>
+        <tr>
+            <td>Correlation</td>
+            <td>{{ correlation }}</td>
+        </tr>
+        <tr>
+            <td>Energy</td>
+            <td>{{ energy }}</td>
+        </tr>
+        <tr>
+            <td>Homogeneity</td>
+            <td>{{ homogeneity }}</td>
+        </tr>
+    </table>
+    <br>
+    
+    <a href="{{ url_for('tugas1_index') }}" class="btn">Hitung Ulang</a>
+    <a href="{{ url_for('home') }}" class="btn">Kembali</a>
+</div>
+
+</body>
+</html>

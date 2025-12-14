@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas 4 – Naive Bayes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Tugas 4 – Naive Bayes</h1>
+
+    <form action="{{ url_for('tugas4_process_dataset') }}" method="POST" enctype="multipart/form-data">
+        <label>Upload Dataset (.csv)</label>
+        <input type="file" name="dataset" accept=".csv" required>
+
+        <button type="submit">Lanjutkan</button>
+    </form>
+    <br>
+
+    <a href="{{ url_for('home') }}" class="btn">Kembali</a>
+</div>
+
+</body>
+</html>

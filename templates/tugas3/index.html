@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload File Tugas 3</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Upload Dataset CSV</h1>
+    <form method="POST" action="{{ url_for('tugas3_process') }}" enctype="multipart/form-data">
+        <input type="file" name="dataset" accept=".csv" required>
+        <button type="submit">Proses</button>
+    </form>
+    <br>
+    
+    <a href="{{ url_for('home') }}" class="btn">Kembali</a>
+</div>
+</body>
+</html>

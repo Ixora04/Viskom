@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas 2 – Sampling & Kuantisasi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Tugas 2 – Sampling & Kuantisasi</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <label>Upload Gambar:</label>
+        <input type="file" name="image" accept="image/png, image/jpeg" required>
+
+        <label>Sampling Factor:</label>
+        <input type="number" name="sampling_factor" min="1" value="2" required>
+
+        <label>Jumlah Level Kuantisasi:</label>
+        <input type="number" name="quant_levels" min="2" value="4" required>
+
+        <button type="submit">Proses</button>
+    </form>
+
+    {% if original %}
+        <h3>Original</h3>
+        <img src="{{ original }}" alt="Original">
+
+        <h3>Sampling Result</h3>
+        <img src="{{ sampling }}" alt="Sampling Result">
+
+        <h3>Quantization Result</h3>
+        <img src="{{ quant }}" alt="Quant Result">
+
+        <h3>Sampling + Quantization</h3>
+        <img src="{{ final }}" alt="Final Result">
+    {% endif %}
+    <br>
+    
+    <a href="{{ url_for('home') }}" class="btn">Kembali ke Beranda</a>
+</div>
+
+</body>
+</html>

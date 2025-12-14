@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas 4 – Prediksi Naive Bayes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Masukkan Nilai Fitur untuk Prediksi</h1>
+
+    <form method="POST" action="{{ url_for('tugas4_process_predict') }}">
+        {% for col in feature_cols %}
+            <div class="form-group">
+                <label for="{{ col }}">{{ col }}:</label>
+                <input type="text" id="{{ col }}" name="{{ col }}" required>
+            </div>
+        {% endfor %}
+        <button type="submit">Prediksi</button>
+    </form>
+    
+    <br>
+    <a href="{{ url_for('tugas4_index') }}" class="btn">Kembali ke Upload</a>
+</div>
+</body>
+</html>
